@@ -98,7 +98,7 @@ export interface EngineUsage {
 
 /** Model choice, split so the UI can offer backend then model. */
 export interface EngineModel {
-  /** Stable id passed to the backend, e.g. `claude-opus-5`. */
+  /** Stable id passed to the backend, e.g. `claude-opus-5-5`. */
   id: string;
   label: string;
   /** Reasoning effort, when the backend supports it. */

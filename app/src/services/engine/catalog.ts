@@ -15,15 +15,17 @@ export const ENGINE_BACKENDS: EngineBackend[] = [
     label: 'Claude',
     requirement: 'Requires the `claude` command, logged in with your subscription.',
     models: [
-      { id: 'claude-opus-5', label: 'Opus 5', effort: 'high' },
-      { id: 'claude-sonnet-5', label: 'Sonnet 5', effort: 'high' },
-      { id: 'claude-haiku-4-5', label: 'Haiku 4.5' },
+      // First entry is the fallback for an unknown or retired saved id.
+      { id: 'claude-opus-5-5', label: 'Opus 5.5', effort: 'high' },
+      { id: 'claude-fable-5-2', label: 'Fable 5.2', effort: 'high' },
+      { id: 'claude-sonnet-5-5', label: 'Sonnet 5.5', effort: 'high' },
+      { id: 'claude-haiku-5-5', label: 'Haiku 5.5', effort: 'high' },
     ],
   },
 ];
 
 export const DEFAULT_BACKEND_ID = 'claude';
-export const DEFAULT_MODEL_ID = 'claude-opus-5';
+export const DEFAULT_MODEL_ID = 'claude-opus-5-5';
 
 export const findModel = (backendId: string, modelId: string): EngineModel => {
   const backend = ENGINE_BACKENDS.find((b) => b.id === backendId) ?? ENGINE_BACKENDS[0]!;

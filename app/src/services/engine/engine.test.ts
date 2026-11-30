@@ -172,7 +172,7 @@ describe('parseCliLine', () => {
 const startOptions = (over: Partial<EngineStartOptions> = {}): EngineStartOptions => ({
   conversationId: 'conv-1',
   bookKey: 'hash-1',
-  model: { id: 'claude-opus-5', label: 'Opus 5', effort: 'high' },
+  model: { id: 'claude-opus-5-5', label: 'Opus 5.5', effort: 'high' },
   webSearch: false,
   harnessContext: { bookTitle: 'Book', bookAuthor: 'Author' },
   ...over,
@@ -229,7 +229,7 @@ describe('buildCliArgs', () => {
 
   it('passes the model and its effort level', () => {
     const args = buildCliArgs(startOptions());
-    expect(args[args.indexOf('--model') + 1]).toBe('claude-opus-5');
+    expect(args[args.indexOf('--model') + 1]).toBe('claude-opus-5-5');
     expect(args[args.indexOf('--effort') + 1]).toBe('high');
     const noEffort = buildCliArgs(
       startOptions({ model: { id: 'claude-haiku-4-5', label: 'Haiku' } }),

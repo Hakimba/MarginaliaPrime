@@ -66,7 +66,7 @@ Chat:
 - Chapter text sent once per conversation; for a PDF, a window of pages around you
 - One conversation per book, resumed where you left it after closing the app
 - Several conversations per book, switchable and deletable
-- Claude Opus 5, Sonnet 5 and Haiku 4.5, chosen in two levels: backend, then model
+- Claude Opus 5.5, Fable 5.2, Sonnet 5.5 and Haiku 5.5, chosen in two levels: backend, then model
 - Optional web search for facts outside the book
 - An **Inspect** panel showing exactly what goes to the model: the command line, the standing
   instructions, the next message verbatim, token usage and the raw event stream

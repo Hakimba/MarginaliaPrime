@@ -21,6 +21,14 @@ il consomme le quota de l'abonnement. Si le binaire `claude` n'est pas dans le `
 
 ---
 
+## Modèles de la génération 5.5
+
+*(fusion directe sur main)*
+
+- **Le sélecteur propose Opus 5.5 (par défaut), Fable 5.2, Sonnet 5.5 et Haiku 5.5**, tous en effort
+  élevé. Fable 5.2 est le plus puissant, mais il consomme davantage le quota de l'abonnement.
+- **Un ancien choix enregistré** (Opus 5, Sonnet 5, Haiku 4.5) bascule sur Opus 5.5.
+
 ## Un glossaire par livre
 
 *(PR #18)*
